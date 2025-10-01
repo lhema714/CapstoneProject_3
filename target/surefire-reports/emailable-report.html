@@ -8,15 +8,14 @@
 <body>
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
-<tr><th colspan="7">TestNGXMLpendencySuite</th></tr>
-<tr><td><a href="#t0">Request_Demo_TestNG</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">31,209</td><td></td><td></td></tr>
-<tr class="stripe"><td><a href="#t1">Process_Discovery1_TestNG</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">30,439</td><td></td><td></td></tr>
-<tr><th>Total</th><th class="num">2</th><th class="num">0</th><th class="num">0</th><th class="num">0</th><th class="num">61,648</th><th colspan="2"></th></tr>
+<tr><th colspan="7">CapstoneProject_3</th></tr>
+<tr><td><a href="#t0">LoginTest</a></td><td class="num">4</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">18,084</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">TestNGXMLpendencySuite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Request_Demo_TestNG &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">automation.Request_Demo_TestNG</td><td><a href="#m0">testProcessDiscovery</a></td><td rowspan="1">1756721047655</td><td rowspan="1">19106</td></tr></tbody>
-<tbody id="t1"><tr><th colspan="4">Process_Discovery1_TestNG &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">automation.Process_Discovery1_TestNG</td><td><a href="#m1">testProcessDiscovery</a></td><td rowspan="1">1756721081167</td><td rowspan="1">16119</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">CapstoneProject_3</th></tr></tbody><tbody id="t0"><tr><th colspan="4">LoginTest &#8212; passed</th></tr><tr class="passedeven"><td rowspan="4">automation.tests.LoginTest</td><td><a href="#m0">loginTest</a></td><td rowspan="4">1759288330799</td><td rowspan="4">2188</td></tr><tr class="passedeven"><td><a href="#m1">loginTest</a></td></tr><tr class="passedeven"><td><a href="#m2">loginTest</a></td></tr><tr class="passedeven"><td><a href="#m3">loginTest</a></td></tr></tbody>
 </table>
-<h2>Request_Demo_TestNG</h2><h3 id="m0">automation.Request_Demo_TestNG#testProcessDiscovery</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h2>Process_Discovery1_TestNG</h2><h3 id="m1">automation.Process_Discovery1_TestNG#testProcessDiscovery</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>LoginTest</h2><h3 id="m0">automation.tests.LoginTest#loginTest</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>{username=standard_user, password=secret_sauce, type=positive, expectedTitle=Swag Labs, expectedError=No error}</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">automation.tests.LoginTest#loginTest</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>{username=locked_out_user, password=secret_sauce1, type=invalid_password, expectedTitle=Swag Labs, expectedError=Epic sadface: Username and password do not match any user in this service}</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">automation.tests.LoginTest#loginTest</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>{username=problem_user, password=secret_sauce, type=positive, expectedTitle=Swag Labs, expectedError=No error}</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">automation.tests.LoginTest#loginTest</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>{username=other_user, password=secret_sauce, type=invalid_user, expectedTitle=Swag Labs, expectedError=Epic sadface: Username and password do not match any user in this service}</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>

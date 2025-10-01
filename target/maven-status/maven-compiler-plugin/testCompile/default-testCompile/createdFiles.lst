@@ -1,0 +1,6 @@
+automation/tests/LoginTest.class
+automation/tests/BaseTest.class
+automation/utilities/ExcelDataProvider.class
+automation/utilities/ExcelDataReader.class
+automation/pages/LoginPage.class
+automation/pages/InventoryPage.class

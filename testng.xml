@@ -1,13 +1,9 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
-<suite name="TestNGXMLpendencySuite" >
-   <test name="Request_Demo_TestNG" >
+<suite name="CapstoneProject_3" >
+   <!--  adding test name and its class -->
+    <test name="LoginTest" >
        <classes> 
-          <class name="automation.Request_Demo_TestNG" />
-       </classes>
-   </test>
-    <test name="Process_Discovery1_TestNG" >
-       <classes> 
-          <class name="automation.Process_Discovery1_TestNG" />
+          <class name="automation.tests.LoginTest" />
        </classes>
    </test>
  </suite>
